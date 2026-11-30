@@ -16,7 +16,7 @@ class AuthController extends Controller
 		    }
 
 		    return view('auth.login');
-		
+
     }
 
     public function login(Request $request)
@@ -40,9 +40,6 @@ class AuthController extends Controller
 
 		    return redirect()->intended(route('dashboard'));
 		}
-
-
-
 
         return back()
             ->withErrors(['email' => 'Email atau password salah'])
